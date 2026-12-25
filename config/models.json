@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "description": "zCaption-BLIP model manifest: 2 runnable image-captioning model(s) - blip-base, blip-large. Files are downloaded from the dedicated ModelScope repositories PassByYou888/<repo>; weights are never committed to Git.",
+  "default_source": "modelscope",
+  "sources": {
+    "modelscope": {
+      "label": "Dedicated ModelScope repository (default)",
+      "url": "https://www.modelscope.cn/models/{repo}/resolve/{revision}/{path}"
+    }
+  },
+  "models_root": "models",
+  "models": [
+    {
+      "name": "blip-base",
+      "title": "BLIP image captioning base (Salesforce, PyTorch)",
+      "license": "BSD-3-Clause",
+      "adapter": "blip",
+      "enabled": true,
+      "used_by": [
+        "blip"
+      ],
+      "runtime_required": true,
+      "dest": "models/blip-image-captioning-base",
+      "upstream": "Salesforce/blip-image-captioning-base",
+      "sources": {
+        "modelscope": {
+          "repo": "PassByYou888/blip-image-captioning-base",
+          "revision": "master",
+          "prefix": ""
+        }
+      },
+      "tasks": [
+        "caption"
+      ],
+      "primary_weight": "pytorch_model.bin",
+      "files": [
+        {
+          "path": "config.json",
+          "size": 4563,
+          "sha256": "f7846f82f4e2c4a2ccbab9ae8b0e44873540a271a76a1288effd078180c13a82",
+          "weight": false
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size": 287,
+          "sha256": "065c10ec97edc5081fbd9655b3d9d25e2647ea6d5dab873325e88eed12d80a7d",
+          "weight": false
+        },
+        {
+          "path": "special_tokens_map.json",
+          "size": 125,
+          "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+          "weight": false
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 711396,
+          "sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+          "weight": false
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 506,
+          "sha256": "5c7f96096284c55e539eff95f4451c19efc34258ddb975a4400d052b77301e5e",
+          "weight": false
+        },
+        {
+          "path": "vocab.txt",
+          "size": 231508,
+          "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+          "weight": false
+        },
+        {
+          "path": "pytorch_model.bin",
+          "size": 989820849,
+          "sha256": "d6638651a5526cc2ede56f2b5104d6851b0755816d220e5e046870430180c767",
+          "weight": true
+        },
+        {
+          "path": "LICENSE.txt",
+          "size": 1482,
+          "sha256": "7d5df2d28b2bf297ecec0b51eb23f6d8d0c39338dae8d92f6d61d9441f77b856",
+          "weight": false
+        }
+      ],
+      "notes": "Classic English one-sentence captioner; 0.22B params; fastest on CPU"
+    },
+    {
+      "name": "blip-large",
+      "title": "BLIP image captioning large (Salesforce, PyTorch)",
+      "license": "BSD-3-Clause",
+      "adapter": "blip",
+      "enabled": true,
+      "used_by": [
+        "blip"
+      ],
+      "runtime_required": true,
+      "dest": "models/blip-image-captioning-large",
+      "upstream": "Salesforce/blip-image-captioning-large",
+      "sources": {
+        "modelscope": {
+          "repo": "PassByYou888/blip-image-captioning-large",
+          "revision": "master",
+          "prefix": ""
+        }
+      },
+      "tasks": [
+        "caption"
+      ],
+      "primary_weight": "model.safetensors",
+      "files": [
+        {
+          "path": "config.json",
+          "size": 4597,
+          "sha256": "cc1da94d8a57fe398a9fcb4abbf794237c168ee58d2015a106754fab9b008b17",
+          "weight": false
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size": 445,
+          "sha256": "0aa66e2e9ac3ea3b5cd4388c35072e22db4e1cc1f96c7872bed07749c712ade1",
+          "weight": false
+        },
+        {
+          "path": "special_tokens_map.json",
+          "size": 125,
+          "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+          "weight": false
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 711396,
+          "sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+          "weight": false
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 527,
+          "sha256": "3169065562f0c7f9d8d046e797d1bf786f267defa3a52ad60faf2631d23a1937",
+          "weight": false
+        },
+        {
+          "path": "vocab.txt",
+          "size": 231508,
+          "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+          "weight": false
+        },
+        {
+          "path": "model.safetensors",
+          "size": 1879014680,
+          "sha256": "ebc867586b8318647dd7b75ef8e52f93f89b98ac7dcbd04d10219d33b9a68c6f",
+          "weight": true
+        },
+        {
+          "path": "LICENSE.txt",
+          "size": 1482,
+          "sha256": "7d5df2d28b2bf297ecec0b51eb23f6d8d0c39338dae8d92f6d61d9441f77b856",
+          "weight": false
+        }
+      ],
+      "notes": "Larger BLIP captioner; 0.47B params"
+    }
+  ]
+}

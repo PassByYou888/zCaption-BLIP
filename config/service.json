@@ -1,0 +1,68 @@
+{
+  "app": "Caption",
+  "endpoint": "ipc:caption",
+  "log_dir": "logs",
+  "default_model": "blip-base",
+  "max_image_bytes": 33554432,
+  "worker_start_timeout_s": 300,
+  "worker_call_timeout_s": 600,
+  "preload": [
+    "blip-base"
+  ],
+  "models": {
+    "blip-base": {
+      "title": "BLIP image captioning base (Salesforce, PyTorch)",
+      "upstream": "https://huggingface.co/Salesforce/blip-image-captioning-base",
+      "license": "BSD-3-Clause",
+      "adapter": "blip",
+      "enabled": true,
+      "python": "${CAPTION_LAB_ROOT}/envs/florence/Scripts/python.exe",
+      "model_dir": "${CAPTION_LAB_ROOT}/models/blip-image-captioning-base",
+      "required_files": [
+        "pytorch_model.bin",
+        "config.json",
+        "preprocessor_config.json",
+        "tokenizer.json"
+      ],
+      "device": "cpu",
+      "max_new_tokens": 40,
+      "languages": [
+        "en"
+      ],
+      "tasks": [
+        "caption"
+      ],
+      "aliases": [
+        "blip"
+      ],
+      "notes": "Classic English one-sentence captioner; 0.22B params; fastest on CPU"
+    },
+    "blip-large": {
+      "title": "BLIP image captioning large (Salesforce, PyTorch)",
+      "upstream": "https://huggingface.co/Salesforce/blip-image-captioning-large",
+      "license": "BSD-3-Clause",
+      "adapter": "blip",
+      "enabled": true,
+      "python": "${CAPTION_LAB_ROOT}/envs/florence/Scripts/python.exe",
+      "model_dir": "${CAPTION_LAB_ROOT}/models/blip-image-captioning-large",
+      "required_files": [
+        "model.safetensors",
+        "config.json",
+        "preprocessor_config.json",
+        "tokenizer.json"
+      ],
+      "device": "cpu",
+      "max_new_tokens": 40,
+      "languages": [
+        "en"
+      ],
+      "tasks": [
+        "caption"
+      ],
+      "aliases": [
+        "blip-large-en"
+      ],
+      "notes": "Larger BLIP captioner; 0.47B params"
+    }
+  }
+}
