@@ -1,0 +1,15 @@
+{
+  "demo": "gallery",
+  "model": "blip-base",
+  "task": "caption",
+  "image": "<repo>",
+  "service_ok": true,
+  "service": "zCaption-BLIP service already running at ipc:caption",
+  "passed": 1,
+  "total": 1,
+  "all_pass": true,
+  "results": [{"ok":true,"caption":"a woman walking two dogs in a field","model":"blip-base","task":"caption","device":"cpu","image_width":1280,"image_height":853,"max_new_tokens":40,"elapsed_ms":2655.6,"wall_ms":2716.8,"error_code":"","error_message":""}],
+  "extra": {"checks":[{"name":"service_ready","ok":true,"detail":"zCaption-BLIP service already running at ipc:caption"},{"name":"gallery_count","ok":true,"detail":"images=2"}]},
+  "screenshot": "<repo>",
+  "log_file": "<repo>"
+}

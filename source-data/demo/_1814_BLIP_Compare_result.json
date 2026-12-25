@@ -1,0 +1,15 @@
+{
+  "demo": "compare",
+  "model": "all",
+  "task": "compare",
+  "image": "<repo>",
+  "service_ok": true,
+  "service": "zCaption-BLIP service already running at ipc:caption",
+  "passed": 2,
+  "total": 2,
+  "all_pass": true,
+  "results": [{"ok":true,"caption":"a woman walking two dogs in a field","model":"blip-base","task":"caption","device":"cpu","image_width":1280,"image_height":853,"max_new_tokens":40,"elapsed_ms":2814.0,"wall_ms":7788.7,"error_code":"","error_message":""},{"ok":true,"caption":"there is a woman walking two dogs on a leash in the woods","model":"blip-large","task":"caption","device":"cpu","image_width":1280,"image_height":853,"max_new_tokens":40,"elapsed_ms":5671.2,"wall_ms":15359.4,"error_code":"","error_message":""}],
+  "extra": {"checks":[{"name":"service_ready","ok":true,"detail":"zCaption-BLIP service already running at ipc:caption"},{"name":"combos","ok":true,"detail":"combos=2"}]},
+  "screenshot": "<repo>",
+  "log_file": "<repo>"
+}

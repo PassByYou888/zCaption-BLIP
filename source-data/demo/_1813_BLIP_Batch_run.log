@@ -1,0 +1,6 @@
+03:13:29  folder=<repo> images=2
+03:13:29  locating zCaption-BLIP service...
+03:13:32  service ready: zCaption-BLIP 1.0.0  app=Caption  default=blip-base  models=2  ready=1  captions=4  fail=0  [blip-base:ready]
+03:13:33  批量描述中: 2 张 ...
+03:13:39  批量完成: 2/2
+03:13:42  screenshot=true <repo> True 1246x869

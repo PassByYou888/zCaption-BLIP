@@ -1,0 +1,26 @@
+{
+  "ok" : true,
+  "image" : "<repo>",
+  "model" : "",
+  "task" : "caption",
+  "error_code" : "",
+  "caption" : "a woman walking two dogs in a field",
+  "data" : {
+    "model" : "blip-base",
+    "task" : "caption",
+    "device" : "cpu",
+    "elapsed_ms" : 2.7665000000000000E+003,
+    "wall_ms" : 9.2483999999999996E+003,
+    "image_width" : 1280,
+    "image_height" : 853,
+    "max_new_tokens" : 40
+  },
+  "service" : {
+    "ok" : true,
+    "version" : "1.0.0",
+    "endpoint" : "ipc:caption",
+    "default_model" : "blip-base",
+    "summary" : "zCaption-BLIP 1.0.0  app=Caption  default=blip-base  models=2  ready=0  captions=0  fail=0"
+  },
+  "total_ms" : 1.3328000000000000E+004
+}

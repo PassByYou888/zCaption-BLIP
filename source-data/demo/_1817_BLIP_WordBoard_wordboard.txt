@@ -1,0 +1,9 @@
+walking	2
+dog	1
+dogs	1
+field	1
+leash	1
+person	1
+small	1
+two	1
+woman	1

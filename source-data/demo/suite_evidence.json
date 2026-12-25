@@ -1,0 +1,434 @@
+{
+  "repo": "zCaption-BLIP",
+  "generated_at": "2026-12-26 03:50:29",
+  "demos": [
+    {
+      "demo": "_1810_BLIP_CLI",
+      "kind": "cli",
+      "passed": 1,
+      "total": 1,
+      "all_pass": true,
+      "model": "blip-base",
+      "task": "caption",
+      "sec": 15,
+      "checks": [],
+      "captions": [
+        {
+          "model": "blip-base",
+          "task": "caption",
+          "caption": "a woman walking two dogs in a field",
+          "ok": true,
+          "elapsed_ms": 2766.5,
+          "wall_ms": 9248.4,
+          "image": 1280,
+          "x": 853
+        }
+      ],
+      "shots": [],
+      "exe_bytes": 794624,
+      "service_ok": true,
+      "result_json": "source-data/demo/_1810_BLIP_CLI_result.json",
+      "run_log": "source-data/demo/_1810_BLIP_CLI_run.log"
+    },
+    {
+      "demo": "_1811_BLIP_Studio",
+      "kind": "gui",
+      "passed": 1,
+      "total": 1,
+      "all_pass": true,
+      "model": "blip-base",
+      "task": "caption",
+      "sec": 19,
+      "checks": [
+        {
+          "name": "service_ready",
+          "ok": true,
+          "detail": "zCaption-BLIP service already running at ipc:caption"
+        },
+        {
+          "name": "model_list",
+          "ok": true,
+          "detail": "models=2"
+        },
+        {
+          "name": "caption",
+          "ok": true,
+          "detail": "blip-base / caption"
+        }
+      ],
+      "captions": [
+        {
+          "model": "blip-base",
+          "task": "caption",
+          "caption": "a woman walking two dogs in a field",
+          "ok": true,
+          "elapsed_ms": 3248.8,
+          "wall_ms": 8760.4,
+          "image": 1280,
+          "x": 853
+        }
+      ],
+      "shots": [
+        {
+          "file": "demos/screenshots/1811_blip_studio.png",
+          "exists": true,
+          "bytes": 310664
+        }
+      ],
+      "exe_bytes": 13763584,
+      "service_ok": true,
+      "result_json": "source-data/demo/_1811_BLIP_Studio_result.json",
+      "run_log": "source-data/demo/_1811_BLIP_Studio_run.log"
+    },
+    {
+      "demo": "_1812_BLIP_FastSnap",
+      "kind": "gui",
+      "passed": 2,
+      "total": 2,
+      "all_pass": true,
+      "model": "blip-base",
+      "task": "caption",
+      "sec": 15,
+      "checks": [
+        {
+          "name": "service_ready",
+          "ok": true,
+          "detail": "zCaption-BLIP service already running at ipc:caption"
+        },
+        {
+          "name": "shots",
+          "ok": true,
+          "detail": "shots=2"
+        }
+      ],
+      "captions": [
+        {
+          "model": "blip-base",
+          "task": "caption",
+          "caption": "a woman walking two dogs in a field",
+          "ok": true,
+          "elapsed_ms": 2574.9,
+          "wall_ms": 2617.6,
+          "image": 1280,
+          "x": 853
+        },
+        {
+          "model": "blip-base",
+          "task": "caption",
+          "caption": "a person walking a small dog on a leash",
+          "ok": true,
+          "elapsed_ms": 2595.4,
+          "wall_ms": 2642.3,
+          "image": 1280,
+          "x": 853
+        }
+      ],
+      "shots": [
+        {
+          "file": "demos/screenshots/1812_blip_fastsnap.png",
+          "exists": true,
+          "bytes": 473649
+        }
+      ],
+      "exe_bytes": 13745152,
+      "service_ok": true,
+      "result_json": "source-data/demo/_1812_BLIP_FastSnap_result.json",
+      "run_log": "source-data/demo/_1812_BLIP_FastSnap_run.log"
+    },
+    {
+      "demo": "_1813_BLIP_Batch",
+      "kind": "gui",
+      "passed": 2,
+      "total": 2,
+      "all_pass": true,
+      "model": "blip-base",
+      "task": "caption",
+      "sec": 15,
+      "checks": [
+        {
+          "name": "service_ready",
+          "ok": true,
+          "detail": "zCaption-BLIP service already running at ipc:caption"
+        },
+        {
+          "name": "image_count",
+          "ok": true,
+          "detail": "images=2"
+        }
+      ],
+      "captions": [
+        {
+          "model": "blip-base",
+          "task": "caption",
+          "caption": "a woman walking two dogs in a field",
+          "ok": true,
+          "elapsed_ms": 2472.5,
+          "wall_ms": 2516.7,
+          "image": 1280,
+          "x": 853
+        },
+        {
+          "model": "blip-base",
+          "task": "caption",
+          "caption": "a person walking a small dog on a leash",
+          "ok": true,
+          "elapsed_ms": 2734.5,
+          "wall_ms": 2793.8,
+          "image": 1280,
+          "x": 853
+        }
+      ],
+      "shots": [
+        {
+          "file": "demos/screenshots/1813_blip_batch.png",
+          "exists": true,
+          "bytes": 80233
+        }
+      ],
+      "exe_bytes": 14158848,
+      "service_ok": true,
+      "result_json": "source-data/demo/_1813_BLIP_Batch_result.json",
+      "run_log": "source-data/demo/_1813_BLIP_Batch_run.log"
+    },
+    {
+      "demo": "_1814_BLIP_Compare",
+      "kind": "gui",
+      "passed": 2,
+      "total": 2,
+      "all_pass": true,
+      "model": "all",
+      "task": "compare",
+      "sec": 33,
+      "checks": [
+        {
+          "name": "service_ready",
+          "ok": true,
+          "detail": "zCaption-BLIP service already running at ipc:caption"
+        },
+        {
+          "name": "combos",
+          "ok": true,
+          "detail": "combos=2"
+        }
+      ],
+      "captions": [
+        {
+          "model": "blip-base",
+          "task": "caption",
+          "caption": "a woman walking two dogs in a field",
+          "ok": true,
+          "elapsed_ms": 2814.0,
+          "wall_ms": 7788.7,
+          "image": 1280,
+          "x": 853
+        },
+        {
+          "model": "blip-large",
+          "task": "caption",
+          "caption": "there is a woman walking two dogs on a leash in the woods",
+          "ok": true,
+          "elapsed_ms": 5671.2,
+          "wall_ms": 15359.4,
+          "image": 1280,
+          "x": 853
+        }
+      ],
+      "shots": [
+        {
+          "file": "demos/screenshots/1814_blip_compare.png",
+          "exists": true,
+          "bytes": 76504
+        }
+      ],
+      "exe_bytes": 14148096,
+      "service_ok": true,
+      "result_json": "source-data/demo/_1814_BLIP_Compare_result.json",
+      "run_log": "source-data/demo/_1814_BLIP_Compare_run.log"
+    },
+    {
+      "demo": "_1815_BLIP_Gallery",
+      "kind": "gui",
+      "passed": 1,
+      "total": 1,
+      "all_pass": true,
+      "model": "blip-base",
+      "task": "caption",
+      "sec": 13,
+      "checks": [
+        {
+          "name": "service_ready",
+          "ok": true,
+          "detail": "zCaption-BLIP service already running at ipc:caption"
+        },
+        {
+          "name": "gallery_count",
+          "ok": true,
+          "detail": "images=2"
+        }
+      ],
+      "captions": [
+        {
+          "model": "blip-base",
+          "task": "caption",
+          "caption": "a woman walking two dogs in a field",
+          "ok": true,
+          "elapsed_ms": 2655.6,
+          "wall_ms": 2716.8,
+          "image": 1280,
+          "x": 853
+        }
+      ],
+      "shots": [
+        {
+          "file": "demos/screenshots/1815_blip_gallery.png",
+          "exists": true,
+          "bytes": 459267
+        }
+      ],
+      "exe_bytes": 13752320,
+      "service_ok": true,
+      "result_json": "source-data/demo/_1815_BLIP_Gallery_result.json",
+      "run_log": "source-data/demo/_1815_BLIP_Gallery_run.log"
+    },
+    {
+      "demo": "_1816_BLIP_Diag",
+      "kind": "gui",
+      "passed": 9,
+      "total": 9,
+      "all_pass": true,
+      "model": "blip-base",
+      "task": "caption",
+      "sec": 12,
+      "checks": [],
+      "captions": [
+        {
+          "model": "blip-base",
+          "task": "caption",
+          "caption": "a woman walking two dogs in a field",
+          "ok": true,
+          "elapsed_ms": 2292.2,
+          "wall_ms": 2353.8,
+          "image": 1280,
+          "x": 853
+        }
+      ],
+      "shots": [
+        {
+          "file": "demos/screenshots/1816_blip_diag.png",
+          "exists": true,
+          "bytes": 89394
+        }
+      ],
+      "exe_bytes": 13683200,
+      "service_ok": true,
+      "result_json": "source-data/demo/_1816_BLIP_Diag_result.json",
+      "run_log": "source-data/demo/_1816_BLIP_Diag_run.log"
+    },
+    {
+      "demo": "_1817_BLIP_WordBoard",
+      "kind": "gui",
+      "passed": 2,
+      "total": 2,
+      "all_pass": true,
+      "model": "blip-base",
+      "task": "caption",
+      "sec": 16,
+      "checks": [
+        {
+          "name": "service_ready",
+          "ok": true,
+          "detail": "zCaption-BLIP service already running at ipc:caption"
+        },
+        {
+          "name": "word_rows",
+          "ok": true,
+          "detail": "rows=9"
+        }
+      ],
+      "captions": [
+        {
+          "model": "blip-base",
+          "task": "caption",
+          "caption": "a woman walking two dogs in a field",
+          "ok": true,
+          "elapsed_ms": 2615.2,
+          "wall_ms": 2670.6,
+          "image": 1280,
+          "x": 853
+        },
+        {
+          "model": "blip-base",
+          "task": "caption",
+          "caption": "a person walking a small dog on a leash",
+          "ok": true,
+          "elapsed_ms": 2819.7,
+          "wall_ms": 2867.2,
+          "image": 1280,
+          "x": 853
+        }
+      ],
+      "shots": [
+        {
+          "file": "demos/screenshots/1817_blip_wordboard.png",
+          "exists": true,
+          "bytes": 91108
+        }
+      ],
+      "exe_bytes": 14149632,
+      "service_ok": true,
+      "result_json": "source-data/demo/_1817_BLIP_WordBoard_result.json",
+      "artifacts": [
+        "source-data/demo/_1817_BLIP_WordBoard_wordboard.txt"
+      ],
+      "run_log": "source-data/demo/_1817_BLIP_WordBoard_run.log"
+    },
+    {
+      "demo": "_1818_BLIP_CaptionCards",
+      "kind": "gui",
+      "passed": 1,
+      "total": 1,
+      "all_pass": true,
+      "model": "blip-base",
+      "task": "caption",
+      "sec": 13,
+      "checks": [
+        {
+          "name": "service_ready",
+          "ok": true,
+          "detail": "zCaption-BLIP service already running at ipc:caption"
+        },
+        {
+          "name": "card_saved",
+          "ok": true,
+          "detail": "<repo>"
+        }
+      ],
+      "captions": [
+        {
+          "model": "blip-base",
+          "task": "caption",
+          "caption": "a woman walking two dogs in a field",
+          "ok": true,
+          "elapsed_ms": 2519.7,
+          "wall_ms": 2585.7,
+          "image": 1280,
+          "x": 853
+        }
+      ],
+      "shots": [
+        {
+          "file": "demos/screenshots/1818_blip_captioncards.png",
+          "exists": true,
+          "bytes": 406426
+        }
+      ],
+      "exe_bytes": 13744640,
+      "service_ok": true,
+      "result_json": "source-data/demo/_1818_BLIP_CaptionCards_result.json",
+      "artifacts": [
+        "source-data/demo/_1818_BLIP_CaptionCards_card.md"
+      ],
+      "run_log": "source-data/demo/_1818_BLIP_CaptionCards_run.log"
+    }
+  ]
+}

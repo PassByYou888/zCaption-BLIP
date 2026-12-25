@@ -1,0 +1,78 @@
+{
+  "repo": "zCaption-BLIP",
+  "generated_at": "2026-12-26 03:50:29",
+  "demos": [
+    {
+      "demo": "_1810_BLIP_CLI",
+      "kind": "cli",
+      "exit": 0,
+      "pass": true,
+      "detail": "passed=1/1",
+      "sec": 15
+    },
+    {
+      "demo": "_1811_BLIP_Studio",
+      "kind": "gui",
+      "exit": 0,
+      "pass": true,
+      "detail": "passed=1/1",
+      "sec": 19
+    },
+    {
+      "demo": "_1812_BLIP_FastSnap",
+      "kind": "gui",
+      "exit": 0,
+      "pass": true,
+      "detail": "passed=2/2",
+      "sec": 15
+    },
+    {
+      "demo": "_1813_BLIP_Batch",
+      "kind": "gui",
+      "exit": 0,
+      "pass": true,
+      "detail": "passed=2/2",
+      "sec": 15
+    },
+    {
+      "demo": "_1814_BLIP_Compare",
+      "kind": "gui",
+      "exit": 0,
+      "pass": true,
+      "detail": "passed=2/2",
+      "sec": 33
+    },
+    {
+      "demo": "_1815_BLIP_Gallery",
+      "kind": "gui",
+      "exit": 0,
+      "pass": true,
+      "detail": "passed=1/1",
+      "sec": 13
+    },
+    {
+      "demo": "_1816_BLIP_Diag",
+      "kind": "gui",
+      "exit": 0,
+      "pass": true,
+      "detail": "passed=9/9",
+      "sec": 12
+    },
+    {
+      "demo": "_1817_BLIP_WordBoard",
+      "kind": "gui",
+      "exit": 0,
+      "pass": true,
+      "detail": "passed=2/2",
+      "sec": 16
+    },
+    {
+      "demo": "_1818_BLIP_CaptionCards",
+      "kind": "gui",
+      "exit": 0,
+      "pass": true,
+      "detail": "passed=1/1",
+      "sec": 13
+    }
+  ]
+}

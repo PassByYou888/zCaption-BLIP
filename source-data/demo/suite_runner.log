@@ -1,0 +1,28 @@
+[03:12:45] service started pid=2348 log=<repo>
+[03:13:00] CLI _1810_BLIP_CLI exit=0 (15s)
+[03:13:13] GUI _1811_BLIP_Studio exit= pass=True passed=1/1 (12s)
+[03:13:29] GUI _1812_BLIP_FastSnap exit= pass=True passed=2/2 (15s)
+[03:13:45] GUI _1813_BLIP_Batch exit= pass=True passed=2/2 (15s)
+[03:14:18] GUI _1814_BLIP_Compare exit= pass=True passed=2/2 (33s)
+[03:14:32] GUI _1815_BLIP_Gallery exit= pass=True passed=1/1 (13s)
+[03:14:45] GUI _1816_BLIP_Diag exit= pass=True passed=9/9 (12s)
+[03:15:01] GUI _1817_BLIP_WordBoard exit= pass=True passed=2/2 (16s)
+[03:15:14] GUI _1818_BLIP_CaptionCards exit= pass=True passed=1/1 (13s)
+[03:15:15] SUMMARY zCaption-BLIP: total=9 failed=8
+--- later rerun after fix ---
+[03:21:13] blip compare-only
+[03:21:23] service started pid=4324 log=<repo>
+[03:21:56] GUI _1814_BLIP_Compare exit= pass=True passed=2/2 (33s)
+[03:21:56] SUMMARY zCaption-BLIP: total=1 failed=1
+[03:34:14] blip studio
+[03:34:23] service started pid=12508 log=<repo>
+[03:34:43] GUI _1811_BLIP_Studio exit= pass=True passed=1/1 (18s)
+[03:34:43] SUMMARY zCaption-BLIP: total=1 failed=1
+[03:34:43] blip compare
+[03:34:53] service started pid=12732 log=<repo>
+[03:35:28] GUI _1814_BLIP_Compare exit= pass=True passed=2/2 (33s)
+[03:35:28] SUMMARY zCaption-BLIP: total=1 failed=1
+[03:42:46] studio zCaption-BLIP
+[03:42:57] service started pid=9440 log=<repo>
+[03:43:17] GUI _1811_BLIP_Studio exit= pass=True passed=1/1 (19s)
+[03:43:17] SUMMARY zCaption-BLIP: total=1 failed=1
