@@ -1,10 +1,10 @@
-# 图文卡片 · park_dog.jpg
+# 图文卡片 · small_dog.jpg
 - 仓库: zCaption-BLIP
 - 模型: blip-base
 - 任务: caption
-- 耗时: 2.52 s
+- 耗时: 1.65 s
 - 图片: 1280x853
 
-> a woman walking two dogs in a field
+> a person walking a small dog on a leash
 
--- zCaption-BLIP · 图文卡片 CaptionCards · 2026-12-26 03:15:09
+-- zCaption-BLIP · 图文卡片 CaptionCards · 2026-12-28 06:38:14

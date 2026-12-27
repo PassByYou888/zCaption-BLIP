@@ -46,3 +46,5 @@ Both are real photographs; no AI-generated image is presented as a real scene.
 - `screenshots/1816_blip_diag.png` - Service health check (_1816_BLIP_Diag)
 - `screenshots/1817_blip_wordboard.png` - Caption word board (_1817_BLIP_WordBoard)
 - `screenshots/1818_blip_captioncards.png` - Shareable caption card (_1818_BLIP_CaptionCards)
+
+Additional state captures sit next to each main screenshot: `<stem>_ready.png` is the window settled right after launch (service ready, before the run), and for image demos `<stem>_small_dog.png` is the same demo run on `demos\assets\small_dog.jpg`.

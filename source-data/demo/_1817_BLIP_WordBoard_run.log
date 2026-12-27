@@ -1,7 +1,7 @@
-03:14:45  folder=<repo> images=2
-03:14:45  locating zCaption-BLIP service...
-03:14:48  service ready: zCaption-BLIP 1.0.0  app=Caption  default=blip-base  models=2  ready=2  captions=10  fail=0  [blip-base:ready, blip-large:ready]
-03:14:49  词板生成中: 2 张 ...
-03:14:55  wordboard: tokens=10, unique=9, rows=9
-03:14:55  词板完成: 2/2
-03:14:58  screenshot=true <repo> True 1246x869
+06:28:36  folder=demos\assets\ images=2
+06:28:36  locating zCaption-BLIP service...
+06:28:39  service ready: zCaption-BLIP 1.0.0  app=Caption  default=blip-base  models=2  ready=2  captions=12  fail=0  [blip-base:ready, blip-large:ready]
+06:28:40  词板生成中: 2 张 ...
+06:28:44  wordboard: tokens=10, unique=9, rows=9
+06:28:44  词板完成: 2/2
+06:28:46  screenshot=true <repo> True 1246x869

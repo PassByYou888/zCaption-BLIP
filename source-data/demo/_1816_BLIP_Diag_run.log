@@ -1,14 +1,14 @@
-03:14:33  locating zCaption-BLIP service...
-03:14:35  service ready: zCaption-BLIP 1.0.0  app=Caption  default=blip-base  models=2  ready=2  captions=9  fail=0  [blip-base:ready, blip-large:ready]
-03:14:35  check service_ready = true (zCaption-BLIP service already running at ipc:caption)
-03:14:35  check service_info = true (1.0.0 / zCaption-BLIP)
-03:14:35  check protocol_v1 = true (protocol=1)
-03:14:35  check default_model = true (blip-base)
-03:14:35  check model_count = true (models=2 expected=2)
-03:14:35  check models_ready = true (2/2 ready)
-03:14:37  探测运行中: blip-base ...
-03:14:39  check caption_probe = true ()
-03:14:39  check caption_nonempty = true (a woman walking two dogs in a field)
-03:14:39  check caption_elapsed = true (2.29 s)
-03:14:39  体检完成: 9/9
-03:14:42  screenshot=true <repo> True 1186x829
+06:28:16  locating zCaption-BLIP service...
+06:28:19  service ready: zCaption-BLIP 1.0.0  app=Caption  default=blip-base  models=2  ready=2  captions=11  fail=0  [blip-base:ready, blip-large:ready]
+06:28:19  check service_ready = true (zCaption-BLIP service already running at ipc:caption)
+06:28:19  check service_info = true (1.0.0 / zCaption-BLIP)
+06:28:19  check protocol_v1 = true (protocol=1)
+06:28:19  check default_model = true (blip-base)
+06:28:19  check model_count = true (models=2 expected=2)
+06:28:19  check models_ready = true (2/2 ready)
+06:28:20  探测运行中: blip-base ...
+06:28:22  check caption_probe = true ()
+06:28:22  check caption_nonempty = true (a woman walking two dogs in a field)
+06:28:22  check caption_elapsed = true (1.56 s)
+06:28:22  体检完成: 9/9
+06:28:25  screenshot=true <repo> True 1186x829
