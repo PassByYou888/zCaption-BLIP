@@ -10,12 +10,13 @@ uses
   cthreads,
   {$ENDIF}
   SysUtils, Interfaces, Forms, CapBLPGallery;
+{$R *.res}
 
 var
   BLPGalleryForm: TBLPGallery;
 begin
   RequireDerivedFormResource := True;
-  Application.Scaled := False;
+  Application.Scaled := True;
   Application.Initialize;
   Application.Title := 'BLIP Paperlight · 图库浏览描述 / Gallery';
   Application.CreateForm(TBLPGallery, BLPGalleryForm);

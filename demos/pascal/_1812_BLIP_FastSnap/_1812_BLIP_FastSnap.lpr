@@ -10,12 +10,13 @@ uses
   cthreads,
   {$ENDIF}
   SysUtils, Interfaces, Forms, CapBLPFastSnap;
+{$R *.res}
 
 var
   BLPFastSnapForm: TBLPFastSnap;
 begin
   RequireDerivedFormResource := True;
-  Application.Scaled := False;
+  Application.Scaled := True;
   Application.Initialize;
   Application.Title := 'BLIP Paperlight · 快拍连击 / FastSnap';
   Application.CreateForm(TBLPFastSnap, BLPFastSnapForm);

@@ -10,12 +10,13 @@ uses
   cthreads,
   {$ENDIF}
   SysUtils, Interfaces, Forms, CapBLPStudio;
+{$R *.res}
 
 var
   BLPStudioForm: TBLPStudio;
 begin
   RequireDerivedFormResource := True;
-  Application.Scaled := False;
+  Application.Scaled := True;
   Application.Initialize;
   Application.Title := 'BLIP Paperlight · 单图描述工作台 / Studio';
   Application.CreateForm(TBLPStudio, BLPStudioForm);

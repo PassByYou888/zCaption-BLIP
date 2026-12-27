@@ -10,12 +10,13 @@ uses
   cthreads,
   {$ENDIF}
   SysUtils, Interfaces, Forms, CapBLPCompare;
+{$R *.res}
 
 var
   BLPCompareForm: TBLPCompare;
 begin
   RequireDerivedFormResource := True;
-  Application.Scaled := False;
+  Application.Scaled := True;
   Application.Initialize;
   Application.Title := 'BLIP Paperlight · 同图多模型对比 / Compare';
   Application.CreateForm(TBLPCompare, BLPCompareForm);

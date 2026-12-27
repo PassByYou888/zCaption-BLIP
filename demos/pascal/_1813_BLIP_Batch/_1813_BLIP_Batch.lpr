@@ -10,12 +10,13 @@ uses
   cthreads,
   {$ENDIF}
   SysUtils, Interfaces, Forms, CapBLPBatch;
+{$R *.res}
 
 var
   BLPBatchForm: TBLPBatch;
 begin
   RequireDerivedFormResource := True;
-  Application.Scaled := False;
+  Application.Scaled := True;
   Application.Initialize;
   Application.Title := 'BLIP Paperlight · 批量描述队列 / Batch';
   Application.CreateForm(TBLPBatch, BLPBatchForm);

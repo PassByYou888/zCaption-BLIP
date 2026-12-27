@@ -10,12 +10,13 @@ uses
   cthreads,
   {$ENDIF}
   SysUtils, Interfaces, Forms, CapBLPWordBoard;
+{$R *.res}
 
 var
   BLPWordBoardForm: TBLPWordBoard;
 begin
   RequireDerivedFormResource := True;
-  Application.Scaled := False;
+  Application.Scaled := True;
   Application.Initialize;
   Application.Title := 'BLIP Paperlight · 描述词板 / WordBoard';
   Application.CreateForm(TBLPWordBoard, BLPWordBoardForm);

@@ -10,12 +10,13 @@ uses
   cthreads,
   {$ENDIF}
   SysUtils, Interfaces, Forms, CapBLPDiag;
+{$R *.res}
 
 var
   BLPDiagForm: TBLPDiag;
 begin
   RequireDerivedFormResource := True;
-  Application.Scaled := False;
+  Application.Scaled := True;
   Application.Initialize;
   Application.Title := 'BLIP Paperlight · 服务体检 / Diag';
   Application.CreateForm(TBLPDiag, BLPDiagForm);

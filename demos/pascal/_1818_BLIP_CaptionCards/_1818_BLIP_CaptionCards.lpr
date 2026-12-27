@@ -10,12 +10,13 @@ uses
   cthreads,
   {$ENDIF}
   SysUtils, Interfaces, Forms, CapBLPCaptionCards;
+{$R *.res}
 
 var
   BLPCaptionCardsForm: TBLPCaptionCards;
 begin
   RequireDerivedFormResource := True;
-  Application.Scaled := False;
+  Application.Scaled := True;
   Application.Initialize;
   Application.Title := 'BLIP Paperlight · 图文卡片 / CaptionCards';
   Application.CreateForm(TBLPCaptionCards, BLPCaptionCardsForm);
